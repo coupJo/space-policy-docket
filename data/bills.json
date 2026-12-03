@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "source": "Live data from the Congress.gov API",
   "bills": [
+    {
+      "bill": "H.R. 11173",
+      "congress": "119th",
+      "title": "Apollo Space Era Memorial Authorization Act",
+      "sponsor": "Rep. Don Bacon (R-NE)",
+      "latest_action": "Referred to the House Committee on Natural Resources.",
+      "action_date": "2026-12-01",
+      "topics": [
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11173"
+    },
+    {
+      "bill": "S. 3639",
+      "congress": "119th",
+      "title": "Satellite and Telecommunications Streamlining Act",
+      "sponsor": "Sen. Ted Cruz (R-TX)",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 735.",
+      "action_date": "2026-11-30",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3639"
+    },
     {
       "bill": "H.R. 11047",
       "congress": "119th",
@@ -619,18 +643,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/5122"
     },
     {
-      "bill": "S. 2632",
-      "congress": "119th",
-      "title": "Saving NASA’s Workforce Act",
-      "sponsor": "Sen. Mazie Hirono (D-HI)",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "action_date": "2025-07-31",
-      "topics": [
-        "NASA & Exploration"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2632"
-    },
-    {
       "bill": "S. 2622",
       "congress": "119th",
       "title": "Space Ready Act",
@@ -641,6 +653,18 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2622"
+    },
+    {
+      "bill": "S. 2632",
+      "congress": "119th",
+      "title": "Saving NASA’s Workforce Act",
+      "sponsor": "Sen. Mazie Hirono (D-HI)",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "action_date": "2025-07-31",
+      "topics": [
+        "NASA & Exploration"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2632"
     },
     {
       "bill": "S.Res. 309",
