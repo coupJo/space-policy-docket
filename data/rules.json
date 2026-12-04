@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "source": "Live data from the Federal Register API",
   "rules": [
+    {
+      "document": "2026-24634",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "agency": "Transportation Department, FAA",
+      "type": "Final Rule",
+      "published": "2026-12-04",
+      "comments_close_on": null,
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes"
+    },
     {
       "document": "2026-22784",
       "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
