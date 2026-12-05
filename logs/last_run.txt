@@ -1,14 +1,20 @@
-Run started 2026-12-04 21:26 UTC
+Run started 2026-12-05 21:13 UTC
 Sponsors remembered from last run: 86
 Scanning the entire 119th Congress for space-related bills…
   …2500 bills scanned, 19 space-related so far (API quota left: 19991)
-  …5000 bills scanned, 29 space-related so far (API quota left: 19980)
-  …7500 bills scanned, 36 space-related so far (API quota left: 19970)
-  …10000 bills scanned, 56 space-related so far (API quota left: 19960)
-  …12500 bills scanned, 61 space-related so far (API quota left: 19950)
-  …15000 bills scanned, 70 space-related so far (API quota left: 19942)
-  …17500 bills scanned, 78 space-related so far (API quota left: 19930)
-  …20000 bills scanned, 86 space-related so far (API quota left: 19921)
+  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
+  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
+  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
+  …5000 bills scanned, 29 space-related so far (API quota left: 19977)
+  …7500 bills scanned, 36 space-related so far (API quota left: 19968)
+  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
+  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
+  …10000 bills scanned, 55 space-related so far (API quota left: 19955)
+  API hiccup (Response ended prematurely); waiting 30s then retrying…
+  …12500 bills scanned, 61 space-related so far (API quota left: 19945)
+  …15000 bills scanned, 70 space-related so far (API quota left: 19935)
+  …17500 bills scanned, 78 space-related so far (API quota left: 19925)
+  …20000 bills scanned, 86 space-related so far (API quota left: 19914)
 Scanned 20000 bills total; 86 look space-related.
 Sponsors: 86 remembered, 0 fetched fresh.
 Wrote 86 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
