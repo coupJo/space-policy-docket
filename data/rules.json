@@ -3,6 +3,32 @@
   "source": "Live data from the Federal Register API",
   "rules": [
     {
+      "document": "2026-24884",
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "agency": "Transportation Department, FAA",
+      "type": "Proposed Rule",
+      "published": "2026-12-08",
+      "comments_close_on": "2027-01-07",
+      "topics": [
+        "Commercial Launch",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification"
+    },
+    {
+      "document": "2026-24883",
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "agency": "Transportation Department, FAA",
+      "type": "Proposed Rule",
+      "published": "2026-12-08",
+      "comments_close_on": "2027-01-07",
+      "topics": [
+        "Commercial Launch",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites"
+    },
+    {
       "document": "2026-24634",
       "title": "Airworthiness Directives; The Boeing Company Airplanes",
       "agency": "Transportation Department, FAA",

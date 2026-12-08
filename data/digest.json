@@ -2,9 +2,25 @@
   "generated": "2026-12-08",
   "window_start": "2026-12-01",
   "window_end": "2026-12-08",
-  "summary": "0 bill actions · 1 rule published · 3 comment deadlines ahead",
+  "summary": "0 bill actions · 3 rules published · 5 comment deadlines ahead",
   "bills": [],
   "rules": [
+    {
+      "document": "2026-24884",
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "agency": "Transportation Department, FAA",
+      "type": "Proposed Rule",
+      "published": "2026-12-08",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification"
+    },
+    {
+      "document": "2026-24883",
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "agency": "Transportation Department, FAA",
+      "type": "Proposed Rule",
+      "published": "2026-12-08",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites"
+    },
     {
       "document": "2026-24634",
       "title": "Airworthiness Directives; The Boeing Company Airplanes",
@@ -35,6 +51,20 @@
       "agency": "Transportation Department, FAA",
       "closes": "2026-12-09",
       "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22782/flight-abort-burden-reducing-clarification-on-end-of-flight-safety-limits"
+    },
+    {
+      "document": "2026-24884",
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "agency": "Transportation Department, FAA",
+      "closes": "2027-01-07",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification"
+    },
+    {
+      "document": "2026-24883",
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "agency": "Transportation Department, FAA",
+      "closes": "2027-01-07",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites"
     }
   ]
 }
