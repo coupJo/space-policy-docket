@@ -1,117 +1,35 @@
-Run started 2026-12-06 21:10 UTC
+Run started 2026-12-08 02:53 UTC
 Sponsors remembered from last run: 86
 Scanning the entire 119th Congress for space-related bills…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  …2500 bills scanned, 19 space-related so far (API quota left: 19988)
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 90s then retrying…
-  …5000 bills scanned, 29 space-related so far (API quota left: 19969)
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  …7500 bills scanned, 36 space-related so far (API quota left: 19954)
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  …10000 bills scanned, 54 space-related so far (API quota left: 19937)
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 30s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 60s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 90s then retrying…
-  API hiccup (HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)); waiting 120s then retrying…
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 638, in getresponse
-    httplib_response = super().getresponse()
-                       ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 510, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/space-policy-docket/space-policy-docket/scripts/fetch_bills.py", line 248, in <module>
-    main()
-  File "/home/runner/work/space-policy-docket/space-policy-docket/scripts/fetch_bills.py", line 181, in main
-    batch = api_get(
-            ^^^^^^^^
-  File "/home/runner/work/space-policy-docket/space-policy-docket/scripts/fetch_bills.py", line 104, in api_get
-    response = requests.get(f"{API_BASE}{path}", params=params, timeout=60)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 87, in get
-    return request("get", url, params=params, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=60)
+  …2500 bills scanned, 18 space-related so far (API quota left: 19991)
+  …5000 bills scanned, 28 space-related so far (API quota left: 19981)
+  …7500 bills scanned, 36 space-related so far (API quota left: 19971)
+  …10000 bills scanned, 55 space-related so far (API quota left: 19962)
+  …12500 bills scanned, 61 space-related so far (API quota left: 19952)
+  …15000 bills scanned, 70 space-related so far (API quota left: 19941)
+  …17500 bills scanned, 78 space-related so far (API quota left: 19931)
+  …20000 bills scanned, 86 space-related so far (API quota left: 19922)
+Scanned 20000 bills total; 86 look space-related.
+Sponsors: 86 remembered, 0 fetched fresh.
+Wrote 86 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
+Searching the Federal Register…
+  'space': 212 documents
+  'satellite': 177 documents
+  'orbital debris': 17 documents
+  'launch vehicle': 48 documents
+  'remote sensing': 30 documents
+  'spaceport': 3 documents
+  'reentry': 25 documents
+309 unique documents; filtering for space relevance…
+Wrote 77 rules to /home/runner/work/space-policy-docket/space-policy-docket/data/rules.json
+Fetching FY 2025 awards funded by NASA…
+  total obligations: $16,778,924,443
+  top recipients: 25
+  top districts: 21
+Fetching FY 2025 awards funded by Space Force…
+  total obligations: $0
+  top recipients: 0
+  top districts: 0
+  Space Force: no award data found — leaving it off the site.
+Wrote 1 program(s) to /home/runner/work/space-policy-docket/space-policy-docket/data/money.json
+Digest: 0 bill actions · 1 rule published · 3 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
