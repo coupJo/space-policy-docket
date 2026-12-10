@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -37,6 +37,19 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11047"
+    },
+    {
+      "bill": "S. 933",
+      "congress": "119th",
+      "title": "NASA Authorization Act of 2026",
+      "sponsor": "Sen. Ted Cruz (R-TX)",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 689.",
+      "action_date": "2026-11-09",
+      "topics": [
+        "NASA & Exploration",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/933"
     },
     {
       "bill": "H.Res. 1597",
@@ -326,18 +339,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4201"
-    },
-    {
-      "bill": "S.Res. 641",
-      "congress": "119th",
-      "title": "A resolution recognizing Girl Scouts of the United States of America on its 114th birthday and celebrating its legacy of providing girls with a supportive and inclusive space where they can explore their world, build meaningful relationships, and have access to experiences that prepare them for a life of leadership.",
-      "sponsor": "Sen. Tammy Duckworth (D-IL)",
-      "latest_action": "Referred to the Committee on the Judiciary. (text: CR S1050-1051)",
-      "action_date": "2026-03-12",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/641"
     },
     {
       "bill": "H.Res. 1114",

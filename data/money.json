@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "source": "Live data from the USAspending.gov API",
   "fiscal_year": "FY 2025",
   "note": "Prime awards (contracts and grants). Districts reflect place of performance — where the work is done.",
@@ -7,7 +7,7 @@
     {
       "key": "nasa",
       "label": "NASA",
-      "total": 16778924443,
+      "total": 16778466484,
       "recipients": [
         {
           "name": "California Institute of Technology",
@@ -107,93 +107,101 @@
         },
         {
           "name": "Regents of the University of California, the",
-          "amount": 106776674
+          "amount": 106706939
         }
       ],
       "districts": [
         {
           "name": "CA-27",
-          "amount": 907898151
+          "amount": 864166353
         },
         {
-          "name": "WA-MULTIPLE DISTRICTS",
-          "amount": 773765027
+          "name": "WA-09",
+          "amount": 767737076
         },
         {
           "name": "AL-05",
-          "amount": 722643496
-        },
-        {
-          "name": "CA-26",
-          "amount": 532747477
+          "amount": 745256332
         },
         {
           "name": "VA-11",
-          "amount": 519546544
+          "amount": 519482004
+        },
+        {
+          "name": "CA-26",
+          "amount": 491955464
+        },
+        {
+          "name": "MD-04",
+          "amount": 417650971
         },
         {
           "name": "FL-06",
-          "amount": 417796491
+          "amount": 408067106
         },
         {
           "name": "VA-10",
-          "amount": 356639228
+          "amount": 363635669
         },
         {
           "name": "CA-32",
-          "amount": 335164786
-        },
-        {
-          "name": "CA-11",
-          "amount": 311252590
+          "amount": 336684206
         },
         {
           "name": "CO-07",
           "amount": 296235713
         },
         {
-          "name": "MD-04",
-          "amount": 293986550
+          "name": "CA-11",
+          "amount": 292164850
         },
         {
           "name": "CA-13",
-          "amount": 280043545
+          "amount": 276526147
         },
         {
           "name": "MD-07",
-          "amount": 270055155
+          "amount": 269252386
         },
         {
           "name": "TX-26",
-          "amount": 256594220
+          "amount": 249263059
         },
         {
           "name": "CA-23",
-          "amount": 248972294
+          "amount": 246125261
         },
         {
           "name": "TX-36",
-          "amount": 196482307
+          "amount": 197102023
+        },
+        {
+          "name": "FL-08",
+          "amount": 191130277
         },
         {
           "name": "CA-04",
-          "amount": 191574590
+          "amount": 185680903
         },
         {
           "name": "CA-24",
-          "amount": 177309160
+          "amount": 169967670
         },
         {
           "name": "FL-26",
-          "amount": 175762616
+          "amount": 164546131
         },
         {
           "name": "TX-27",
-          "amount": 166538585
+          "amount": 164093349
         },
         {
           "name": "TX-03",
           "amount": 160860839
+        },
+        {
+          "name": "CA-28",
+          "amount": 147461428
         }
       ]
     }

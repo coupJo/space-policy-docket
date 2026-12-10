@@ -1,16 +1,17 @@
-Run started 2026-12-08 23:58 UTC
-Sponsors remembered from last run: 86
+Run started 2026-12-10 04:00 UTC
+Sponsors remembered from last run: 85
 Scanning the entire 119th Congress for space-related bills…
-  …2500 bills scanned, 16 space-related so far (API quota left: 19993)
-  …5000 bills scanned, 27 space-related so far (API quota left: 19984)
-  …7500 bills scanned, 35 space-related so far (API quota left: 19973)
-  …10000 bills scanned, 53 space-related so far (API quota left: 19963)
-  …12500 bills scanned, 60 space-related so far (API quota left: 19952)
-  …15000 bills scanned, 69 space-related so far (API quota left: 19943)
-  …17500 bills scanned, 77 space-related so far (API quota left: 19932)
-  …20000 bills scanned, 85 space-related so far (API quota left: 19922)
+  …2500 bills scanned, 13 space-related so far (API quota left: 19990)
+  API hiccup (Response ended prematurely); waiting 30s then retrying…
+  …5000 bills scanned, 27 space-related so far (API quota left: 19979)
+  …7500 bills scanned, 35 space-related so far (API quota left: 19969)
+  …10000 bills scanned, 54 space-related so far (API quota left: 19959)
+  …12500 bills scanned, 59 space-related so far (API quota left: 19949)
+  …15000 bills scanned, 69 space-related so far (API quota left: 19939)
+  …17500 bills scanned, 77 space-related so far (API quota left: 19929)
+  …20000 bills scanned, 85 space-related so far (API quota left: 19919)
 Scanned 20000 bills total; 85 look space-related.
-Sponsors: 85 remembered, 0 fetched fresh.
+Sponsors: 84 remembered, 1 fetched fresh.
 Wrote 85 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
 Searching the Federal Register…
   'space': 214 documents
@@ -23,13 +24,13 @@ Searching the Federal Register…
 311 unique documents; filtering for space relevance…
 Wrote 79 rules to /home/runner/work/space-policy-docket/space-policy-docket/data/rules.json
 Fetching FY 2025 awards funded by NASA…
-  total obligations: $16,778,924,443
+  total obligations: $16,778,466,484
   top recipients: 25
-  top districts: 21
+  top districts: 23
 Fetching FY 2025 awards funded by Space Force…
   total obligations: $0
   top recipients: 0
   top districts: 0
   Space Force: no award data found — leaving it off the site.
 Wrote 1 program(s) to /home/runner/work/space-policy-docket/space-policy-docket/data/money.json
-Digest: 0 bill actions · 3 rules published · 5 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
+Digest: 0 bill actions · 3 rules published · 2 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json

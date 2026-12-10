@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08",
-  "window_start": "2026-12-01",
-  "window_end": "2026-12-08",
-  "summary": "0 bill actions · 3 rules published · 5 comment deadlines ahead",
+  "generated": "2026-12-10",
+  "window_start": "2026-12-03",
+  "window_end": "2026-12-10",
+  "summary": "0 bill actions · 3 rules published · 2 comment deadlines ahead",
   "bills": [],
   "rules": [
     {
@@ -31,27 +31,6 @@
     }
   ],
   "deadlines": [
-    {
-      "document": "2026-22784",
-      "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-      "agency": "Transportation Department, FAA",
-      "closes": "2026-12-09",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return"
-    },
-    {
-      "document": "2026-22783",
-      "title": "Flight Safety Limits Objectives Burden Reducing Clarification",
-      "agency": "Transportation Department, FAA",
-      "closes": "2026-12-09",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22783/flight-safety-limits-objectives-burden-reducing-clarification"
-    },
-    {
-      "document": "2026-22782",
-      "title": "Flight Abort Burden Reducing Clarification on End of Flight Safety Limits",
-      "agency": "Transportation Department, FAA",
-      "closes": "2026-12-09",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22782/flight-abort-burden-reducing-clarification-on-end-of-flight-safety-limits"
-    },
     {
       "document": "2026-24884",
       "title": "Population Exposure Analysis Burden Reducing Clarification",
