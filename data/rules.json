@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": "Live data from the Federal Register API",
   "rules": [
+    {
+      "document": "2026-25064",
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "agency": "FCC",
+      "type": "Proposed Rule",
+      "published": "2026-12-10",
+      "comments_close_on": "2027-02-08",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
+    },
     {
       "document": "2026-24884",
       "title": "Population Exposure Analysis Burden Reducing Clarification",

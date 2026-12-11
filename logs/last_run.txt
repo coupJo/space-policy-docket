@@ -1,36 +1,35 @@
-Run started 2026-12-10 04:00 UTC
+Run started 2026-12-11 06:29 UTC
 Sponsors remembered from last run: 85
 Scanning the entire 119th Congress for space-related bills…
   …2500 bills scanned, 13 space-related so far (API quota left: 19990)
-  API hiccup (Response ended prematurely); waiting 30s then retrying…
-  …5000 bills scanned, 27 space-related so far (API quota left: 19979)
-  …7500 bills scanned, 35 space-related so far (API quota left: 19969)
-  …10000 bills scanned, 54 space-related so far (API quota left: 19959)
-  …12500 bills scanned, 59 space-related so far (API quota left: 19949)
-  …15000 bills scanned, 69 space-related so far (API quota left: 19939)
-  …17500 bills scanned, 77 space-related so far (API quota left: 19929)
-  …20000 bills scanned, 85 space-related so far (API quota left: 19919)
-Scanned 20000 bills total; 85 look space-related.
-Sponsors: 84 remembered, 1 fetched fresh.
-Wrote 85 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
+  …5000 bills scanned, 26 space-related so far (API quota left: 19980)
+  …7500 bills scanned, 35 space-related so far (API quota left: 19970)
+  …10000 bills scanned, 55 space-related so far (API quota left: 19963)
+  …12500 bills scanned, 61 space-related so far (API quota left: 19951)
+  …15000 bills scanned, 71 space-related so far (API quota left: 19942)
+  …17500 bills scanned, 75 space-related so far (API quota left: 19931)
+  …20000 bills scanned, 87 space-related so far (API quota left: 19922)
+Scanned 20000 bills total; 87 look space-related.
+Sponsors: 85 remembered, 2 fetched fresh.
+Wrote 87 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
 Searching the Federal Register…
-  'space': 214 documents
-  'satellite': 177 documents
+  'space': 215 documents
+  'satellite': 178 documents
   'orbital debris': 17 documents
-  'launch vehicle': 50 documents
+  'launch vehicle': 51 documents
   'remote sensing': 30 documents
   'spaceport': 4 documents
   'reentry': 27 documents
-311 unique documents; filtering for space relevance…
-Wrote 79 rules to /home/runner/work/space-policy-docket/space-policy-docket/data/rules.json
+312 unique documents; filtering for space relevance…
+Wrote 80 rules to /home/runner/work/space-policy-docket/space-policy-docket/data/rules.json
 Fetching FY 2025 awards funded by NASA…
-  total obligations: $16,778,466,484
+  total obligations: $16,778,466,394
   top recipients: 25
-  top districts: 23
+  top districts: 24
 Fetching FY 2025 awards funded by Space Force…
   total obligations: $0
   top recipients: 0
   top districts: 0
   Space Force: no award data found — leaving it off the site.
 Wrote 1 program(s) to /home/runner/work/space-policy-docket/space-policy-docket/data/money.json
-Digest: 0 bill actions · 3 rules published · 2 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
+Digest: 1 bill action · 3 rules published · 2 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
