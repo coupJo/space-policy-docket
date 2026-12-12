@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
-  "summary": "1 bill action · 3 rules published · 2 comment deadlines ahead",
+  "generated": "2026-12-12",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
+  "summary": "1 bill action · 5 rules published · 3 comment deadlines ahead",
   "bills": [
     {
       "bill": "H.R. 11280",
@@ -13,6 +13,22 @@
     }
   ],
   "rules": [
+    {
+      "document": "2026-25181",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "agency": "NASA",
+      "type": "Final Rule",
+      "published": "2026-12-11",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia"
+    },
+    {
+      "document": "2026-25193",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "agency": "Transportation Department, FAA",
+      "type": "Final Rule",
+      "published": "2026-12-11",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes"
+    },
     {
       "document": "2026-25064",
       "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
@@ -52,6 +68,13 @@
       "agency": "Transportation Department, FAA",
       "closes": "2027-01-07",
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites"
+    },
+    {
+      "document": "2026-25181",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "agency": "NASA",
+      "closes": "2027-01-11",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia"
     }
   ]
 }

@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "source": "Live data from the Federal Register API",
   "rules": [
+    {
+      "document": "2026-25181",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "agency": "NASA",
+      "type": "Final Rule",
+      "published": "2026-12-11",
+      "comments_close_on": "2027-01-11",
+      "topics": [
+        "NASA & Exploration",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia"
+    },
+    {
+      "document": "2026-25193",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "agency": "Transportation Department, FAA",
+      "type": "Final Rule",
+      "published": "2026-12-11",
+      "comments_close_on": "2027-01-25",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes"
+    },
     {
       "document": "2026-25064",
       "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
