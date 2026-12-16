@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-15",
-  "window_start": "2026-12-08",
-  "window_end": "2026-12-15",
-  "summary": "1 bill action · 3 rules published · 3 comment deadlines ahead",
-  "bills": [
-    {
-      "bill": "H.R. 11280",
-      "title": "CTEP Reauthorization and Commercial Space Technologies Act",
-      "latest_action": "Referred to the House Committee on Financial Services.",
-      "action_date": "2026-12-09",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11280"
-    }
-  ],
+  "generated": "2026-12-16",
+  "window_start": "2026-12-09",
+  "window_end": "2026-12-16",
+  "summary": "0 bill actions · 3 rules published · 3 comment deadlines ahead",
+  "bills": [],
   "rules": [
     {
       "document": "2026-25181",
