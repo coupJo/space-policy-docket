@@ -1,9 +1,24 @@
 {
-  "generated": "2026-12-16",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-16",
-  "summary": "0 bill actions · 3 rules published · 3 comment deadlines ahead",
-  "bills": [],
+  "generated": "2026-12-17",
+  "window_start": "2026-12-10",
+  "window_end": "2026-12-17",
+  "summary": "2 bill actions · 2 rules published · 3 comment deadlines ahead",
+  "bills": [
+    {
+      "bill": "H.R. 11477",
+      "title": "To require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
+    },
+    {
+      "bill": "H.R. 11500",
+      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
+    }
+  ],
   "rules": [
     {
       "document": "2026-25181",
@@ -20,14 +35,6 @@
       "type": "Final Rule",
       "published": "2026-12-11",
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes"
-    },
-    {
-      "document": "2026-25064",
-      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
-      "agency": "FCC",
-      "type": "Proposed Rule",
-      "published": "2026-12-10",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
     }
   ],
   "deadlines": [

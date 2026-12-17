@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "source": "Live data from the Congress.gov API",
   "bills": [
+    {
+      "bill": "H.R. 11477",
+      "congress": "119th",
+      "title": "To require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "sponsor": "Rep. Jim Costa (D-CA)",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
+    },
+    {
+      "bill": "H.R. 11500",
+      "congress": "119th",
+      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
+      "sponsor": "Rep. Sam Liccardo (D-CA)",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "Spectrum & Comms",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
+    },
     {
       "bill": "H.R. 11280",
       "congress": "119th",
@@ -50,19 +75,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11047"
-    },
-    {
-      "bill": "S. 933",
-      "congress": "119th",
-      "title": "NASA Authorization Act of 2026",
-      "sponsor": "Sen. Ted Cruz (R-TX)",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 689.",
-      "action_date": "2026-11-09",
-      "topics": [
-        "NASA & Exploration",
-        "Regulatory & Licensing"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/933"
     },
     {
       "bill": "H.Res. 1597",
@@ -173,18 +185,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/9651"
     },
     {
-      "bill": "H.R. 9592",
-      "congress": "119th",
-      "title": "American Space Leadership for the 21st Century Act",
-      "sponsor": "Rep. Sheri Biggs (R-SC)",
-      "latest_action": "Referred to the House Committee on Foreign Affairs.",
-      "action_date": "2026-07-06",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9592"
-    },
-    {
       "bill": "S. 4905",
       "congress": "119th",
       "title": "Space Ready 2.0 Act",
@@ -279,19 +279,6 @@
         "NASA & Exploration"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/695"
-    },
-    {
-      "bill": "S. 2351",
-      "congress": "119th",
-      "title": "Space Exploration Research Act",
-      "sponsor": "Sen. Ted Cruz (R-TX)",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 369.",
-      "action_date": "2026-04-13",
-      "topics": [
-        "NASA & Exploration",
-        "Science & Weather"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2351"
     },
     {
       "bill": "H.R. 8198",
@@ -412,19 +399,6 @@
         "NASA & Exploration"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7379"
-    },
-    {
-      "bill": "H.R. 7273",
-      "congress": "119th",
-      "title": "NASA Reauthorization Act of 2026",
-      "sponsor": "Rep. Brian Babin (R-TX)",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0.",
-      "action_date": "2026-02-04",
-      "topics": [
-        "NASA & Exploration",
-        "Regulatory & Licensing"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
     },
     {
       "bill": "S. 3672",
@@ -786,18 +760,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1946"
-    },
-    {
-      "bill": "S.Res. 228",
-      "congress": "119th",
-      "title": "A resolution supporting May 2, 2025, as \"National Space Day\" in recognition of the significant positive impact the aerospace community has and will continue to have on the United States of America.",
-      "sponsor": "Sen. Jerry Moran (R-KS)",
-      "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2934; text: CR S2931)",
-      "action_date": "2025-05-14",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/228"
     },
     {
       "bill": "H.Res. 370",
