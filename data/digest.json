@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-17",
-  "window_start": "2026-12-10",
-  "window_end": "2026-12-17",
-  "summary": "2 bill actions · 2 rules published · 3 comment deadlines ahead",
+  "generated": "2026-12-18",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-18",
+  "summary": "4 bill actions · 0 rules published · 3 comment deadlines ahead",
   "bills": [
     {
-      "bill": "H.R. 11477",
-      "title": "To require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
-      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
+      "bill": "H.R. 7273",
+      "title": "NASA Authorization Act",
+      "latest_action": "Received in the Senate.",
+      "action_date": "2026-12-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
     },
     {
       "bill": "H.R. 11500",
@@ -17,26 +17,23 @@
       "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "action_date": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
-    }
-  ],
-  "rules": [
-    {
-      "document": "2026-25181",
-      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
-      "agency": "NASA",
-      "type": "Final Rule",
-      "published": "2026-12-11",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia"
     },
     {
-      "document": "2026-25193",
-      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
-      "agency": "Transportation Department, FAA",
-      "type": "Final Rule",
-      "published": "2026-12-11",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes"
+      "bill": "H.R. 11507",
+      "title": "To provide for orbital debris research and development, and for other purposes.",
+      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+      "action_date": "2026-12-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
+    },
+    {
+      "bill": "H.R. 11477",
+      "title": "Russian Satellite Threat Assessment and Sanctions Act of 2026",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
     }
   ],
+  "rules": [],
   "deadlines": [
     {
       "document": "2026-24884",
