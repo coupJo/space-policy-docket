@@ -1,15 +1,29 @@
 {
-  "generated": "2026-12-18",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-18",
-  "summary": "4 bill actions · 0 rules published · 3 comment deadlines ahead",
+  "generated": "2026-12-19",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-19",
+  "summary": "6 bill actions · 0 rules published · 3 comment deadlines ahead",
   "bills": [
+    {
+      "bill": "S. 6084",
+      "title": "Space Ready Let's Go Act",
+      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
+    },
     {
       "bill": "H.R. 7273",
       "title": "NASA Authorization Act",
-      "latest_action": "Received in the Senate.",
-      "action_date": "2026-12-17",
+      "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    },
+    {
+      "bill": "S. 6066",
+      "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "action_date": "2026-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
       "bill": "H.R. 11500",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "Live data from the USAspending.gov API",
   "fiscal_year": "FY 2025",
   "note": "Prime awards (contracts and grants). Districts reflect place of performance — where the work is done.",
@@ -113,27 +113,27 @@
       "districts": [
         {
           "name": "AL-05",
-          "amount": 1774974222
+          "amount": 1809830656
         },
         {
           "name": "CA-28",
-          "amount": 1746503033
+          "amount": 1780047377
         },
         {
           "name": "FL-08",
-          "amount": 1163549256
+          "amount": 1171341455
         },
         {
           "name": "MD-04",
-          "amount": 970361875
+          "amount": 1025959109
         },
         {
           "name": "TX-36",
-          "amount": 951059371
+          "amount": 1003841510
         },
         {
           "name": "VA-11",
-          "amount": 921560990
+          "amount": 922043881
         },
         {
           "name": "WA-09",
@@ -141,63 +141,63 @@
         },
         {
           "name": "CA-43",
-          "amount": 664829426
+          "amount": 676616884
         },
         {
           "name": "MD-03",
-          "amount": 410478817
+          "amount": 410463217
         },
         {
           "name": "VA-10",
-          "amount": 356434880
+          "amount": 357507361
         },
         {
           "name": "MD-07",
-          "amount": 347768145
+          "amount": 347788145
         },
         {
           "name": "CO-07",
-          "amount": 333333799
+          "amount": 330955624
         },
         {
           "name": "CA-32",
-          "amount": 328679351
+          "amount": 326867351
         },
         {
           "name": "CA-36",
-          "amount": 183658309
+          "amount": 186029696
         },
         {
           "name": "CA-27",
-          "amount": 178041599
-        },
-        {
-          "name": "CA-26",
-          "amount": 153146486
-        },
-        {
-          "name": "VA-03",
-          "amount": 145895978
+          "amount": 174596878
         },
         {
           "name": "CO-02",
-          "amount": 139335436
+          "amount": 147835911
         },
         {
-          "name": "VA-02",
-          "amount": 137571078
+          "name": "VA-03",
+          "amount": 146170484
         },
         {
-          "name": "CA-16",
-          "amount": 129775333
-        },
-        {
-          "name": "CA-11",
-          "amount": 126279133
+          "name": "CA-26",
+          "amount": 143696809
         },
         {
           "name": "MS-04",
-          "amount": 116830460
+          "amount": 143428268
+        },
+        {
+          "name": "VA-02",
+          "amount": 139211463
+        },
+        {
+          "name": "CA-16",
+          "amount": 132774322
+        },
+        {
+          "name": "CA-11",
+          "amount": 124324182
         },
         {
           "name": "CA-18",
@@ -206,6 +206,10 @@
         {
           "name": "CA-12",
           "amount": 97938592
+        },
+        {
+          "name": "TX-31",
+          "amount": 93871537
         }
       ]
     }

@@ -1,19 +1,43 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "Live data from the Congress.gov API",
   "bills": [
+    {
+      "bill": "S. 6084",
+      "congress": "119th",
+      "title": "Space Ready Let's Go Act",
+      "sponsor": "Sen. Ashley Moody (R-FL)",
+      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
+      "topics": [
+        "General Space"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
+    },
     {
       "bill": "H.R. 7273",
       "congress": "119th",
       "title": "NASA Authorization Act",
       "sponsor": "Rep. Brian Babin (R-TX)",
-      "latest_action": "Received in the Senate.",
-      "action_date": "2026-12-17",
+      "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
       "topics": [
         "NASA & Exploration",
         "Regulatory & Licensing"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    },
+    {
+      "bill": "S. 6066",
+      "congress": "119th",
+      "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "sponsor": "Sen. Marsha Blackburn (R-TN)",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "action_date": "2026-12-18",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
       "bill": "H.R. 11500",
@@ -246,18 +270,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4905"
-    },
-    {
-      "bill": "S. 1898",
-      "congress": "119th",
-      "title": "ORBITS Act of 2025",
-      "sponsor": "Sen. John Hickenlooper (D-CO)",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 440.",
-      "action_date": "2026-06-18",
-      "topics": [
-        "Orbital Debris"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1898"
     },
     {
       "bill": "H.R. 9193",
@@ -788,18 +800,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/4065"
-    },
-    {
-      "bill": "H.R. 3804",
-      "congress": "119th",
-      "title": "Space Launch Noise Mitigation Study Act",
-      "sponsor": "Rep. Salud Carbajal (D-CA)",
-      "latest_action": "Referred to the House Committee on Armed Services.",
-      "action_date": "2025-06-06",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3804"
     },
     {
       "bill": "S. 1946",

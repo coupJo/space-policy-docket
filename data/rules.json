@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "Live data from the Federal Register API",
   "rules": [
+    {
+      "document": "2026-25976",
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "agency": "FCC",
+      "type": "Proposed Rule",
+      "published": "2026-12-21",
+      "comments_close_on": "2027-02-19",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
+    },
+    {
+      "document": "2026-25973",
+      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "agency": "FCC",
+      "type": "Proposed Rule",
+      "published": "2026-12-21",
+      "comments_close_on": "2027-03-22",
+      "topics": [
+        "Spectrum & Comms",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+    },
     {
       "document": "2026-25181",
       "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
