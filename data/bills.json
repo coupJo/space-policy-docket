@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -270,6 +270,18 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4905"
+    },
+    {
+      "bill": "S. 1898",
+      "congress": "119th",
+      "title": "ORBITS Act of 2025",
+      "sponsor": "Sen. John Hickenlooper (D-CO)",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 440.",
+      "action_date": "2026-06-18",
+      "topics": [
+        "Orbital Debris"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1898"
     },
     {
       "bill": "H.R. 9193",
