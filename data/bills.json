@@ -1,19 +1,7 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "source": "Live data from the Congress.gov API",
   "bills": [
-    {
-      "bill": "S. 6084",
-      "congress": "119th",
-      "title": "Space Ready Let's Go Act",
-      "sponsor": "Sen. Ashley Moody (R-FL)",
-      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
-    },
     {
       "bill": "H.R. 7273",
       "congress": "119th",
@@ -26,6 +14,18 @@
         "Regulatory & Licensing"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    },
+    {
+      "bill": "S. 6084",
+      "congress": "119th",
+      "title": "Space Ready Let's Go Act",
+      "sponsor": "Sen. Ashley Moody (R-FL)",
+      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
+      "topics": [
+        "General Space"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
     },
     {
       "bill": "S. 6066",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "source": "Live data from the Federal Register API",
   "rules": [
     {
@@ -8,7 +8,7 @@
       "agency": "FCC",
       "type": "Proposed Rule",
       "published": "2026-12-21",
-      "comments_close_on": "2027-02-19",
+      "comments_close_on": "2027-01-20",
       "topics": [
         "Spectrum & Comms"
       ],
@@ -20,7 +20,7 @@
       "agency": "FCC",
       "type": "Proposed Rule",
       "published": "2026-12-21",
-      "comments_close_on": "2027-03-22",
+      "comments_close_on": "2027-02-19",
       "topics": [
         "Spectrum & Comms",
         "Regulatory & Licensing"

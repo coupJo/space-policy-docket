@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-20",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-20",
-  "summary": "6 bill actions · 0 rules published · 3 comment deadlines ahead",
+  "generated": "2026-12-21",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-21",
+  "summary": "6 bill actions · 2 rules published · 4 comment deadlines ahead",
   "bills": [
-    {
-      "bill": "S. 6084",
-      "title": "Space Ready Let's Go Act",
-      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
-    },
     {
       "bill": "H.R. 7273",
       "title": "NASA Authorization Act",
       "latest_action": "Passed Senate without amendment by Unanimous Consent.",
       "action_date": "2026-12-18",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    },
+    {
+      "bill": "S. 6084",
+      "title": "Space Ready Let's Go Act",
+      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "action_date": "2026-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
     },
     {
       "bill": "S. 6066",
@@ -47,7 +47,24 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
     }
   ],
-  "rules": [],
+  "rules": [
+    {
+      "document": "2026-25976",
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "agency": "FCC",
+      "type": "Proposed Rule",
+      "published": "2026-12-21",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
+    },
+    {
+      "document": "2026-25973",
+      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "agency": "FCC",
+      "type": "Proposed Rule",
+      "published": "2026-12-21",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+    }
+  ],
   "deadlines": [
     {
       "document": "2026-24884",
@@ -69,6 +86,13 @@
       "agency": "NASA",
       "closes": "2027-01-11",
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia"
+    },
+    {
+      "document": "2026-25976",
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "agency": "FCC",
+      "closes": "2027-01-20",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
     }
   ]
 }
