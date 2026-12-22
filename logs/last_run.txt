@@ -1,16 +1,16 @@
-Run started 2026-12-21 21:36 UTC
+Run started 2026-12-22 19:51 UTC
 Sponsors remembered from last run: 90
 Scanning the entire 119th Congress for space-related bills…
-  …2500 bills scanned, 12 space-related so far (API quota left: 19992)
+  …2500 bills scanned, 13 space-related so far (API quota left: 19991)
   …5000 bills scanned, 28 space-related so far (API quota left: 19981)
-  …7500 bills scanned, 39 space-related so far (API quota left: 19971)
-  …10000 bills scanned, 44 space-related so far (API quota left: 19963)
-  …12500 bills scanned, 65 space-related so far (API quota left: 19951)
-  …15000 bills scanned, 72 space-related so far (API quota left: 19941)
-  …17500 bills scanned, 79 space-related so far (API quota left: 19932)
+  …7500 bills scanned, 38 space-related so far (API quota left: 19971)
+  …10000 bills scanned, 44 space-related so far (API quota left: 19960)
+  …12500 bills scanned, 65 space-related so far (API quota left: 19950)
+  …15000 bills scanned, 70 space-related so far (API quota left: 19942)
+  …17500 bills scanned, 77 space-related so far (API quota left: 19931)
   …20000 bills scanned, 90 space-related so far (API quota left: 19921)
 Scanned 20000 bills total; 90 look space-related.
-Sponsors: 90 remembered, 0 fetched fresh.
+Sponsors: 89 remembered, 1 fetched fresh.
 Wrote 90 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
 Searching the Federal Register…
   'space': 221 documents
@@ -23,7 +23,7 @@ Searching the Federal Register…
 322 unique documents; filtering for space relevance…
 Wrote 84 rules to /home/runner/work/space-policy-docket/space-policy-docket/data/rules.json
 Fetching FY 2025 awards funded by NASA…
-  total obligations: $16,778,365,893
+  total obligations: $16,777,004,562
   top recipients: 25
   top districts: 25
 Fetching FY 2025 awards funded by Space Force…
@@ -32,4 +32,4 @@ Fetching FY 2025 awards funded by Space Force…
   top districts: 0
   Space Force: no award data found — leaving it off the site.
 Wrote 1 program(s) to /home/runner/work/space-policy-docket/space-policy-docket/data/money.json
-Digest: 6 bill actions · 2 rules published · 4 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
+Digest: 7 bill actions · 2 rules published · 4 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -7,8 +7,8 @@
       "congress": "119th",
       "title": "NASA Authorization Act",
       "sponsor": "Rep. Brian Babin (R-TX)",
-      "latest_action": "Passed Senate without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
+      "latest_action": "Message on Senate action sent to the House.",
+      "action_date": "2026-12-21",
       "topics": [
         "NASA & Exploration",
         "Regulatory & Licensing"
@@ -20,12 +20,24 @@
       "congress": "119th",
       "title": "Space Ready Let's Go Act",
       "sponsor": "Sen. Ashley Moody (R-FL)",
-      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
+      "latest_action": "Held at the desk.",
+      "action_date": "2026-12-21",
       "topics": [
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
+    },
+    {
+      "bill": "H.R. 11597",
+      "congress": "119th",
+      "title": "To require the Consumer Product Safety Commission to carry out a public awareness campaign regarding the safe use of space heaters, and for other purposes.",
+      "sponsor": "Rep. Josh Gottheimer (D-NJ)",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "action_date": "2026-12-21",
+      "topics": [
+        "General Space"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11597"
     },
     {
       "bill": "S. 6066",
@@ -40,19 +52,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
-      "bill": "H.R. 11500",
-      "congress": "119th",
-      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
-      "sponsor": "Rep. Sam Liccardo (D-CA)",
-      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "topics": [
-        "Spectrum & Comms",
-        "Regulatory & Licensing"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
-    },
-    {
       "bill": "H.R. 11507",
       "congress": "119th",
       "title": "To provide for orbital debris research and development, and for other purposes.",
@@ -64,6 +63,19 @@
         "Science & Weather"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
+    },
+    {
+      "bill": "H.R. 11500",
+      "congress": "119th",
+      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
+      "sponsor": "Rep. Sam Liccardo (D-CA)",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "Spectrum & Comms",
+        "Regulatory & Licensing"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
     },
     {
       "bill": "H.R. 11477",
@@ -113,18 +125,6 @@
         "Spectrum & Comms"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3639"
-    },
-    {
-      "bill": "H.R. 11047",
-      "congress": "119th",
-      "title": "Aerospace Transparency Act",
-      "sponsor": "Rep. John Moolenaar (R-MI)",
-      "latest_action": "Referred to the House Committee on Armed Services.",
-      "action_date": "2026-11-17",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11047"
     },
     {
       "bill": "S. 933",

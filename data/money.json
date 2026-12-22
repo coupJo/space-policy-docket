@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "source": "Live data from the USAspending.gov API",
   "fiscal_year": "FY 2025",
   "note": "Prime awards (contracts and grants). Districts reflect place of performance — where the work is done.",
@@ -7,7 +7,7 @@
     {
       "key": "nasa",
       "label": "NASA",
-      "total": 16778365893,
+      "total": 16777004562,
       "recipients": [
         {
           "name": "California Institute of Technology",
@@ -113,11 +113,11 @@
       "districts": [
         {
           "name": "AL-05",
-          "amount": 1812780656
+          "amount": 1812980656
         },
         {
           "name": "CA-28",
-          "amount": 1780047377
+          "amount": 1780657809
         },
         {
           "name": "FL-08",
@@ -125,7 +125,7 @@
         },
         {
           "name": "MD-04",
-          "amount": 1025959109
+          "amount": 1073227327
         },
         {
           "name": "TX-36",
@@ -145,7 +145,7 @@
         },
         {
           "name": "MD-03",
-          "amount": 411547598
+          "amount": 411487082
         },
         {
           "name": "VA-10",
@@ -153,7 +153,7 @@
         },
         {
           "name": "MD-07",
-          "amount": 347788145
+          "amount": 344595013
         },
         {
           "name": "CO-07",
@@ -161,19 +161,19 @@
         },
         {
           "name": "CA-32",
-          "amount": 328457203
+          "amount": 328286150
         },
         {
           "name": "CA-36",
-          "amount": 186460144
+          "amount": 186673521
         },
         {
           "name": "CA-27",
-          "amount": 174596878
+          "amount": 173905510
         },
         {
           "name": "CO-02",
-          "amount": 147835911
+          "amount": 149889207
         },
         {
           "name": "VA-03",
@@ -185,7 +185,7 @@
         },
         {
           "name": "CA-26",
-          "amount": 143336543
+          "amount": 140448954
         },
         {
           "name": "VA-02",
@@ -193,19 +193,19 @@
         },
         {
           "name": "CA-16",
-          "amount": 132774322
+          "amount": 133411549
         },
         {
           "name": "CA-11",
-          "amount": 123651436
+          "amount": 123410718
         },
         {
           "name": "CA-18",
-          "amount": 105218233
+          "amount": 119414664
         },
         {
           "name": "CA-12",
-          "amount": 97438592
+          "amount": 96185520
         },
         {
           "name": "TX-31",

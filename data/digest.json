@@ -1,22 +1,29 @@
 {
-  "generated": "2026-12-21",
-  "window_start": "2026-12-14",
-  "window_end": "2026-12-21",
-  "summary": "6 bill actions · 2 rules published · 4 comment deadlines ahead",
+  "generated": "2026-12-22",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-22",
+  "summary": "7 bill actions · 2 rules published · 4 comment deadlines ahead",
   "bills": [
     {
       "bill": "H.R. 7273",
       "title": "NASA Authorization Act",
-      "latest_action": "Passed Senate without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
+      "latest_action": "Message on Senate action sent to the House.",
+      "action_date": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
     },
     {
       "bill": "S. 6084",
       "title": "Space Ready Let's Go Act",
-      "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "action_date": "2026-12-18",
+      "latest_action": "Held at the desk.",
+      "action_date": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084"
+    },
+    {
+      "bill": "H.R. 11597",
+      "title": "To require the Consumer Product Safety Commission to carry out a public awareness campaign regarding the safe use of space heaters, and for other purposes.",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "action_date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11597"
     },
     {
       "bill": "S. 6066",
@@ -26,18 +33,18 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
-      "bill": "H.R. 11500",
-      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
-      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
-    },
-    {
       "bill": "H.R. 11507",
       "title": "To provide for orbital debris research and development, and for other purposes.",
       "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
       "action_date": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
+    },
+    {
+      "bill": "H.R. 11500",
+      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
     },
     {
       "bill": "H.R. 11477",
