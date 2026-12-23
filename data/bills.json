@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -7,8 +7,8 @@
       "congress": "119th",
       "title": "NASA Authorization Act",
       "sponsor": "Rep. Brian Babin (R-TX)",
-      "latest_action": "Message on Senate action sent to the House.",
-      "action_date": "2026-12-21",
+      "latest_action": "Presented to President.",
+      "action_date": "2026-12-22",
       "topics": [
         "NASA & Exploration",
         "Regulatory & Licensing"
@@ -52,6 +52,18 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
+      "bill": "H.R. 11477",
+      "congress": "119th",
+      "title": "Russian Satellite Threat Assessment and Sanctions Act of 2026",
+      "sponsor": "Rep. Jim Costa (D-CA)",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "General Space"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
+    },
+    {
       "bill": "H.R. 11507",
       "congress": "119th",
       "title": "To provide for orbital debris research and development, and for other purposes.",
@@ -76,18 +88,6 @@
         "Regulatory & Licensing"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
-    },
-    {
-      "bill": "H.R. 11477",
-      "congress": "119th",
-      "title": "Russian Satellite Threat Assessment and Sanctions Act of 2026",
-      "sponsor": "Rep. Jim Costa (D-CA)",
-      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
     },
     {
       "bill": "H.R. 11280",
@@ -125,6 +125,18 @@
         "Spectrum & Comms"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3639"
+    },
+    {
+      "bill": "H.R. 11047",
+      "congress": "119th",
+      "title": "Aerospace Transparency Act",
+      "sponsor": "Rep. John Moolenaar (R-MI)",
+      "latest_action": "Referred to the House Committee on Armed Services.",
+      "action_date": "2026-11-17",
+      "topics": [
+        "General Space"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11047"
     },
     {
       "bill": "S. 933",
@@ -1077,18 +1089,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/23"
-    },
-    {
-      "bill": "H.R. 108",
-      "congress": "119th",
-      "title": "Space Research Innovation Act",
-      "sponsor": "Rep. Andy Biggs (R-AZ)",
-      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
-      "action_date": "2025-01-03",
-      "topics": [
-        "Science & Weather"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/108"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "Live data from the USAspending.gov API",
   "fiscal_year": "FY 2025",
   "note": "Prime awards (contracts and grants). Districts reflect place of performance — where the work is done.",
@@ -185,7 +185,7 @@
         },
         {
           "name": "CA-26",
-          "amount": 140448954
+          "amount": 140275564
         },
         {
           "name": "VA-02",
@@ -197,7 +197,7 @@
         },
         {
           "name": "CA-11",
-          "amount": 123410718
+          "amount": 123238308
         },
         {
           "name": "CA-18",

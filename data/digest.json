@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-22",
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-22",
-  "summary": "7 bill actions · 2 rules published · 4 comment deadlines ahead",
+  "generated": "2026-12-23",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-23",
+  "summary": "4 bill actions · 2 rules published · 4 comment deadlines ahead",
   "bills": [
     {
       "bill": "H.R. 7273",
       "title": "NASA Authorization Act",
-      "latest_action": "Message on Senate action sent to the House.",
-      "action_date": "2026-12-21",
+      "latest_action": "Presented to President.",
+      "action_date": "2026-12-22",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273"
     },
     {
@@ -31,27 +31,6 @@
       "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
       "action_date": "2026-12-18",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
-    },
-    {
-      "bill": "H.R. 11507",
-      "title": "To provide for orbital debris research and development, and for other purposes.",
-      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
-      "action_date": "2026-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
-    },
-    {
-      "bill": "H.R. 11500",
-      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
-      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
-    },
-    {
-      "bill": "H.R. 11477",
-      "title": "Russian Satellite Threat Assessment and Sanctions Act of 2026",
-      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
     }
   ],
   "rules": [
