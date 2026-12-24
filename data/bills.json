@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -1089,6 +1089,18 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/23"
+    },
+    {
+      "bill": "H.R. 108",
+      "congress": "119th",
+      "title": "Space Research Innovation Act",
+      "sponsor": "Rep. Andy Biggs (R-AZ)",
+      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+      "action_date": "2025-01-03",
+      "topics": [
+        "Science & Weather"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/108"
     }
   ]
 }
