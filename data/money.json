@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": "Live data from the USAspending.gov API",
   "fiscal_year": "FY 2025",
   "note": "Prime awards (contracts and grants). Districts reflect place of performance — where the work is done.",
@@ -7,7 +7,7 @@
     {
       "key": "nasa",
       "label": "NASA",
-      "total": 16777004562,
+      "total": 16777874753,
       "recipients": [
         {
           "name": "California Institute of Technology",
@@ -71,7 +71,7 @@
         },
         {
           "name": "Caci, INC. - Federal",
-          "amount": 133463507
+          "amount": 134333698
         },
         {
           "name": "Science Systems and Applications, INC.",
@@ -125,7 +125,7 @@
         },
         {
           "name": "MD-04",
-          "amount": 1073252327
+          "amount": 1076282568
         },
         {
           "name": "TX-36",
@@ -133,7 +133,7 @@
         },
         {
           "name": "VA-11",
-          "amount": 921893881
+          "amount": 922764071
         },
         {
           "name": "WA-09",

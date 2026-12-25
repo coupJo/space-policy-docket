@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24",
-  "window_start": "2026-12-17",
-  "window_end": "2026-12-24",
-  "summary": "4 bill actions · 2 rules published · 4 comment deadlines ahead",
+  "generated": "2026-12-25",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-25",
+  "summary": "3 bill actions · 2 rules published · 4 comment deadlines ahead",
   "bills": [
     {
       "bill": "H.R. 7273",
@@ -24,13 +24,6 @@
       "latest_action": "Referred to the House Committee on Energy and Commerce.",
       "action_date": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11597"
-    },
-    {
-      "bill": "S. 6066",
-      "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
-      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
-      "action_date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     }
   ],
   "rules": [

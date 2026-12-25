@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -52,6 +52,18 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
+      "bill": "H.R. 11500",
+      "congress": "119th",
+      "title": "Ukraine Satellite Communications Accountability Act",
+      "sponsor": "Rep. Sam Liccardo (D-CA)",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "Spectrum & Comms"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
+    },
+    {
       "bill": "H.R. 11477",
       "congress": "119th",
       "title": "Russian Satellite Threat Assessment and Sanctions Act of 2026",
@@ -75,19 +87,6 @@
         "Science & Weather"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
-    },
-    {
-      "bill": "H.R. 11500",
-      "congress": "119th",
-      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
-      "sponsor": "Rep. Sam Liccardo (D-CA)",
-      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "action_date": "2026-12-16",
-      "topics": [
-        "Spectrum & Comms",
-        "Regulatory & Licensing"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500"
     },
     {
       "bill": "H.R. 11280",
@@ -246,18 +245,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5329"
-    },
-    {
-      "bill": "H.R. 9651",
-      "congress": "119th",
-      "title": "Space Ready 2.0 Act",
-      "sponsor": "Rep. Mike Haridopolos (R-FL)",
-      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
-      "action_date": "2026-07-13",
-      "topics": [
-        "General Space"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9651"
     },
     {
       "bill": "H.R. 9592",
