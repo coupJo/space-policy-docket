@@ -1,16 +1,16 @@
-Run started 2026-12-27 18:24 UTC
-Sponsors remembered from last run: 90
+Run started 2026-12-28 23:16 UTC
+Sponsors remembered from last run: 91
 Scanning the entire 119th Congress for space-related bills…
   …2500 bills scanned, 16 space-related so far (API quota left: 19991)
-  …5000 bills scanned, 29 space-related so far (API quota left: 19982)
-  …7500 bills scanned, 39 space-related so far (API quota left: 19970)
-  …10000 bills scanned, 45 space-related so far (API quota left: 19962)
-  …12500 bills scanned, 66 space-related so far (API quota left: 19952)
+  …5000 bills scanned, 29 space-related so far (API quota left: 19980)
+  …7500 bills scanned, 39 space-related so far (API quota left: 19971)
+  …10000 bills scanned, 45 space-related so far (API quota left: 19961)
+  …12500 bills scanned, 66 space-related so far (API quota left: 19950)
   …15000 bills scanned, 71 space-related so far (API quota left: 19940)
   …17500 bills scanned, 78 space-related so far (API quota left: 19931)
-  …20000 bills scanned, 91 space-related so far (API quota left: 19920)
+  …20000 bills scanned, 91 space-related so far (API quota left: 19921)
 Scanned 20000 bills total; 91 look space-related.
-Sponsors: 90 remembered, 1 fetched fresh.
+Sponsors: 91 remembered, 0 fetched fresh.
 Wrote 91 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
 Searching the Federal Register…
   'space': 223 documents
@@ -32,4 +32,4 @@ Fetching FY 2025 awards funded by Space Force…
   top districts: 0
   Space Force: no award data found — leaving it off the site.
 Wrote 1 program(s) to /home/runner/work/space-policy-docket/space-policy-docket/data/money.json
-Digest: 3 bill actions · 2 rules published · 5 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json
+Digest: 1 bill action · 1 rule published · 5 comment deadlines ahead  →  /home/runner/work/space-policy-docket/space-policy-docket/data/digest.json

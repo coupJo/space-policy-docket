@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "source": "Live data from the Congress.gov API",
   "bills": [
     {
@@ -52,6 +52,19 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
     },
     {
+      "bill": "H.R. 11507",
+      "congress": "119th",
+      "title": "To provide for orbital debris research and development, and for other purposes.",
+      "sponsor": "Rep. Joe Neguse (D-CO)",
+      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+      "action_date": "2026-12-16",
+      "topics": [
+        "Orbital Debris",
+        "Science & Weather"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
+    },
+    {
       "bill": "H.R. 11500",
       "congress": "119th",
       "title": "Ukraine Satellite Communications Accountability Act",
@@ -74,19 +87,6 @@
         "General Space"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
-    },
-    {
-      "bill": "H.R. 11507",
-      "congress": "119th",
-      "title": "To provide for orbital debris research and development, and for other purposes.",
-      "sponsor": "Rep. Joe Neguse (D-CO)",
-      "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
-      "action_date": "2026-12-16",
-      "topics": [
-        "Orbital Debris",
-        "Science & Weather"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
     },
     {
       "bill": "H.R. 11280",
