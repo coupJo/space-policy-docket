@@ -1,14 +1,14 @@
-Run started 2026-12-31 20:28 UTC
+Run started 2027-01-01 20:45 UTC
 Sponsors remembered from last run: 90
 Scanning the entire 119th Congress for space-related bills…
-  …2500 bills scanned, 15 space-related so far (API quota left: 19992)
-  …5000 bills scanned, 29 space-related so far (API quota left: 19984)
-  …7500 bills scanned, 39 space-related so far (API quota left: 19970)
+  …2500 bills scanned, 15 space-related so far (API quota left: 19991)
+  …5000 bills scanned, 28 space-related so far (API quota left: 19981)
+  …7500 bills scanned, 39 space-related so far (API quota left: 19971)
   …10000 bills scanned, 45 space-related so far (API quota left: 19961)
-  …12500 bills scanned, 66 space-related so far (API quota left: 19952)
-  …15000 bills scanned, 71 space-related so far (API quota left: 19945)
-  …17500 bills scanned, 77 space-related so far (API quota left: 19930)
-  …20000 bills scanned, 90 space-related so far (API quota left: 19926)
+  …12500 bills scanned, 66 space-related so far (API quota left: 19950)
+  …15000 bills scanned, 71 space-related so far (API quota left: 19940)
+  …17500 bills scanned, 77 space-related so far (API quota left: 19931)
+  …20000 bills scanned, 90 space-related so far (API quota left: 19920)
 Scanned 20000 bills total; 90 look space-related.
 Sponsors: 90 remembered, 0 fetched fresh.
 Wrote 90 bills to /home/runner/work/space-policy-docket/space-policy-docket/data/bills.json
